@@ -1,3 +1,4 @@
+Used for automatic certificate delivery to Naumen
 # Build
 go build main.go
 
