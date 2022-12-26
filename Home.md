@@ -2,7 +2,7 @@
 go build main.go
 
 # Run
-./main //not arguments
+./main 
 
 # Configure
 After the first launch, a configuration file config.cfg will be created, where you need to specify the values:
