@@ -1,4 +1,3 @@
-Welcome to the NaumenUploadLicense wiki!
 # Build
 go build main.go
 
